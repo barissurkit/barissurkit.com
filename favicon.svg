@@ -1,10 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-    <title>Barış Sürkit yazılım simgesi</title>
-    <path fill="#526b76"
-        d="M15 5.5C8.7 6.2 5.6 10.1 5 16.2c-.7 9.6-.4 22.8.8 31.9.8 6.2 4.8 9.5 11.2 10.1 9.3.8 21.4.5 30.4-.5 6.6-.8 10-4.4 10.7-10.7.9-8.8.8-21.7-.3-30.6-.8-6.4-4.7-9.8-11-10.5A139 139 0 0 0 15 5.5Z" />
-    <g fill="none" stroke="#f7f6f1" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.8">
-        <path d="M25.2 18.1c-3.5 3.8-7.1 7.7-10.2 12.3 2.8 4.3 6.1 8.2 9.7 12" />
-        <path d="M39.2 18.6c3.6 3.6 7 7.5 9.9 11.8-2.7 4.2-6 8.2-9.6 11.9" />
-        <path d="M36.4 14.7c-2.5 9.8-5.3 23.3-8.1 34.5" />
-    </g>
+  <title>Barış Sürkit</title>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#244b70"/>
+  <g fill="none" stroke="#fff" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M15.5 44.5v-25h7c3.8 0 6.3 2.4 6.3 6.2s-2.5 6.1-6.3 6.1h-7m7 0c4.5 0 7.2 2.3 7.2 6.3s-2.7 6.4-7.2 6.4h-7"/>
+    <path d="M49.5 21.5c-1.7-1.5-3.9-2.3-6.1-2.3-4.4 0-7 2.4-7 6 0 8.8 14.3 4.7 14.3 13.3 0 3.9-3 6.3-7.4 6.3-2.9 0-5.5-1-7.7-3"/>
+  </g>
 </svg>
