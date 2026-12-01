@@ -1,14 +1,8 @@
-# Accessible CV companions
+# CV sources
 
-These semantic HTML files mirror the content of the downloadable English and Turkish CV PDFs. The supplied PDF exports at the repository root are canonical because their layouts differ by language.
+The HTML files provide the content and print styles for the downloadable CVs. The English CV uses a single-column US Letter layout. The Turkish CV uses a two-column A4 layout and includes the original portrait.
 
-The HTML companions can be rendered for a quick content review with WeasyPrint:
-
-```sh
-mkdir -p tmp/pdfs
-weasyprint --pdf-variant pdf/ua-1 cv-source/cv-en.html tmp/pdfs/cv-en-companion.pdf
-weasyprint --pdf-variant pdf/ua-1 cv-source/cv-tr.html tmp/pdfs/cv-tr-companion.pdf
-```
+Print each HTML file with Chromium using the Carlito font, a scale of 100%, background graphics enabled, and browser headers and footers disabled. Use the page size declared in the stylesheet and keep the existing PDF filenames at the repository root.
 
 After every PDF replacement, confirm that each document is one page, reports `Tagged: yes`, and exposes a logical heading/list/link structure:
 

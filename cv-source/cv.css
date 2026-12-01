@@ -1,27 +1,23 @@
-@page {
+@page resume-en {
+    size: letter;
+    margin: 34pt 51pt 39pt;
+}
+
+@page resume-tr {
     size: A4;
-    margin: 11mm 13mm 10mm;
+    margin: 19pt 24pt 22pt;
 }
 
 :root {
-    color: #2f3134;
-    font-family: "Nimbus Sans", "Liberation Sans", Arial, sans-serif;
-    font-size: 9pt;
-    line-height: 1.2;
+    color: #242424;
+    font-family: Carlito, Calibri, Arial, sans-serif;
+    font-size: 10pt;
+    line-height: 1.37;
 }
 
-* {
-    box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
-body {
-    margin: 0;
-}
-
-address {
-    font-style: normal;
-}
-
+body,
 h1,
 h2,
 h3,
@@ -32,162 +28,95 @@ dd {
     margin: 0;
 }
 
-a {
-    color: #183d75;
-    text-decoration: none;
-}
+a { color: #244b76; text-decoration: none; }
 
-.resume-header {
-    padding-bottom: 2.2mm;
-    border-bottom: 2.2pt solid #1f3a68;
-}
+address { font-style: normal; }
 
 h1 {
-    color: #1f3a68;
-    font-size: 26pt;
-    font-weight: 700;
-    letter-spacing: -0.02em;
-    line-height: 1;
-}
-
-.role {
-    margin-top: 2.1mm;
-    color: #52565a;
-    font-size: 12pt;
-    line-height: 1.1;
-}
-
-.contact-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 1mm 6mm;
-    margin-top: 2.4mm;
-    padding: 0;
-    color: #45494d;
-    font-size: 8.4pt;
-    list-style: none;
-}
-
-.contact-list + .contact-list {
-    margin-top: 1mm;
-}
-
-.contact-list li {
-    white-space: nowrap;
-}
-
-.contact-label {
-    color: #1f3a68;
-    font-weight: 700;
-}
-
-section {
-    break-inside: avoid;
-}
-
-h2 {
-    margin-top: 2.8mm;
-    padding-bottom: 0.9mm;
-    border-bottom: 0.7pt solid #c9d3e2;
-    color: #1f3a68;
-    font-size: 11.5pt;
-    font-weight: 700;
-    letter-spacing: 0.075em;
-    line-height: 1;
+    font-size: 21pt;
+    line-height: 1.05;
     text-transform: uppercase;
 }
 
-.profile-copy {
-    margin-top: 1.5mm;
-    text-align: left;
-}
-
-.entry {
-    margin-top: 1.4mm;
-    break-inside: avoid;
-}
-
-.entry-heading {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 4mm;
+h2 {
+    margin-block: 10pt 4pt;
+    padding-bottom: 2pt;
+    border-bottom: .6pt solid #b8c6d6;
+    color: #1f3a68;
+    font-size: 10.4pt;
+    line-height: 1.15;
+    text-transform: uppercase;
 }
 
 h3 {
-    color: #27292c;
-    font-size: 9.3pt;
-    font-weight: 700;
-    line-height: 1.15;
+    font-size: 10pt;
+    line-height: 1.18;
 }
 
-.tech {
-    color: #1f3a68;
-    font-weight: 400;
-    font-style: italic;
-}
+h3 a { color: inherit; }
+h3 a:hover, a:hover { text-decoration: underline; }
 
-.date,
-.reference {
-    flex-shrink: 0;
-    color: #717579;
-    font-style: italic;
-}
+.entry { margin-top: 6pt; break-inside: avoid; }
+.entry-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 7pt; }
+.date { flex-shrink: 0; }
+.details { margin-top: 2pt; padding-left: 11pt; }
+.details li + li { margin-top: 3pt; }
+.contact-list { padding: 0; list-style: none; }
+.skills-list dt { font-weight: 700; }
+.entry-subtitle { margin-top: 3pt; }
 
-.reference {
-    color: #183d75;
-    font-style: normal;
-}
+[lang="en"] body { page: resume-en; }
+[lang="en"] .resume-header { text-align: center; }
+[lang="en"] h1 { color: #1f3a68; }
+[lang="en"] .role { margin-top: 3pt; font-size: 11pt; font-weight: 700; }
+[lang="en"] .contact-list { display: flex; justify-content: center; flex-wrap: wrap; margin-top: 3pt; color: #424242; font-size: 8.7pt; }
+[lang="en"] .contact-list li + li { border-left: .5pt solid #808080; margin-left: 5pt; padding-left: 5pt; }
+[lang="en"] .skills-list div + div { margin-top: 2pt; }
+[lang="en"] .skills-list dt,
+[lang="en"] .skills-list dd,
+[lang="en"] .training-entry h3,
+[lang="en"] .training-entry p { display: inline; }
+[lang="en"] .skills-list dt::after { content: ": "; }
+[lang="en"] .training-entry p::before { content: " | "; }
 
-.reference a {
-    color: inherit;
-}
-
-.entry-subtitle {
-    margin-top: 0.6mm;
-    color: #515559;
-}
-
-.details {
-    margin-top: 0.6mm;
-    padding-left: 4.2mm;
-}
-
-.details li {
-    margin-top: 0.35mm;
-    padding-left: 0.2mm;
-}
-
-.details li::marker {
-    color: #2f3134;
-}
-
-.skills-list {
-    margin-top: 1.4mm;
-}
-
-.skills-list > div {
+[lang="tr"] { color: #262c35; font-size: 9.75pt; line-height: 1.42; }
+[lang="tr"] body {
+    page: resume-tr;
     display: grid;
-    grid-template-columns: 44mm 1fr;
-    gap: 2mm;
-    margin-top: 0.7mm;
+    grid-template: "sidebar header" auto "sidebar main" 1fr / 175pt minmax(0, 1fr);
+    column-gap: 9pt;
+    min-height: 800pt;
+    padding: 12pt 6pt 0 3pt;
+    border-top: 3.5pt solid #8fa2b7;
+}
+[lang="tr"] .resume-header { grid-area: header; margin-top: 6pt; }
+[lang="tr"] h1 { font-size: 24pt; }
+[lang="tr"] .role { margin-top: 3pt; color: #49647f; font-size: 10.4pt; text-transform: uppercase; }
+[lang="tr"] main { grid-area: main; }
+[lang="tr"] .resume-sidebar { grid-area: sidebar; padding: 4pt 7pt 10pt 5pt; border-right: 1pt solid #c9d3df; background: #f5f8fa; font-size: 8.7pt; }
+[lang="tr"] .resume-portrait { display: block; width: 151pt; height: 151pt; clip-path: circle(49.5%); margin: 0 auto 11pt; }
+[lang="tr"] h2 { margin-top: 13pt; color: #262c35; border-color: #879eb8; font-size: 10.8pt; }
+[lang="tr"] .resume-sidebar h2 { margin-top: 15pt; }
+[lang="tr"] .resume-sidebar h3 { font-size: 9pt; }
+[lang="tr"] .contact-list li + li { margin-top: 2pt; }
+[lang="tr"] .contact-list a { color: inherit; text-decoration: underline; }
+[lang="tr"] .entry-heading { display: block; }
+[lang="tr"] .date,
+[lang="tr"] .project-subtitle { color: #4c647e; }
+[lang="tr"] .date { font-size: 9pt; font-style: italic; }
+[lang="tr"] .details li::marker { color: #5c7591; }
+[lang="tr"] .project-subtitle { font-weight: 400; }
+[lang="tr"] .tech-label { font-weight: 700; }
+[lang="tr"] .project-tech { padding-left: 11pt; color: #4c647e; font-size: 8.7pt; }
+[lang="tr"] .skills-list div + div,
+[lang="tr"] .training-entry + .training-entry { margin-top: 5pt; }
+
+@media screen {
+    body { max-width: 760px; margin: 30px auto; padding-inline: 20px; }
 }
 
-.skills-list dt {
-    color: #1f3a68;
-    font-weight: 700;
-}
-
-.skills-list dd {
-    min-width: 0;
-}
-
-.compact-section h2 {
-    margin-top: 2.5mm;
-}
-
-@media print {
-    a {
-        text-decoration: none;
-    }
+@media screen and (max-width: 520px) {
+    [lang="tr"] body { display: block; padding: 12px; }
+    [lang="tr"] .resume-sidebar { margin-top: 20px; }
+    .entry-heading { display: block; }
 }

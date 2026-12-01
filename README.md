@@ -6,7 +6,7 @@ Personal portfolio website for Barış Sürkit, a software developer and Compute
 
 ## What is included
 
-- Selected project showcase for AI Search Engine, DevLens, BütçeDostum, and the portfolio itself
+- DevLens featured first, followed by AI Search Engine, BütçeDostum, Customer Churn Analysis, and Impostra
 - Engineering-focused case studies for [AI Search Engine](https://barissurkit.com/projects/ai-search-engine/) and [DevLens](https://barissurkit.com/projects/devlens/)
 - English/Turkish language switching with persisted light/dark theme preference
 - Responsive layout, skip link, keyboard focus styles, semantic landmarks, and descriptive image alternatives

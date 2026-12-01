@@ -77,12 +77,12 @@ test("script.js is syntactically valid JavaScript", () => {
   execFileSync(process.execPath, ["--check", join(root, "script.js")]);
 });
 
-test("every data-i18n and data-i18n-content key used in the pages has a Turkish translation", () => {
+test("page copy, metadata, and image alt text keys have Turkish translations", () => {
   const script = read("script.js");
   const keys = new Set();
   for (const file of pages.filter((f) => !rel(f).startsWith("cv-source/"))) {
     const html = readFileSync(file, "utf8");
-    for (const [, key] of html.matchAll(/data-i18n(?:-content)?="([^"]+)"/g)) keys.add(key);
+    for (const [, key] of html.matchAll(/data-i18n(?:-content|-alt)?="([^"]+)"/g)) keys.add(key);
   }
   assert.ok(keys.size > 0);
   const missing = [...keys].filter((key) => !script.includes(`"${key}"`));
